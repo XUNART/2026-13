@@ -1,0 +1,6 @@
+{
+  "name": "Chladni Lab — 克拉尼图形与声波共振粒子实验室",
+  "description": "高精度声波共振与驻波物理粒子交互教学实验室：实时调节频率、模态阶数、方圆金属板与麦克风收音，直观探索波节与波腹的几何之美。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
